@@ -1,0 +1,11 @@
+# Dependencias (no se usan en este proyecto, pero se ignoran por si se agregan)
+node_modules/
+
+# Base de datos local de usuarios: no se sube al repositorio
+data/
+
+# Archivos del sistema operativo y del editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

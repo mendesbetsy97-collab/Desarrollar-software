@@ -1,0 +1,15 @@
+{
+  "name": "servicio-autenticacion",
+  "version": "2.0.0",
+  "description": "Servicio web del sistema de gestión académica: autenticación, programas y estudiantes (AA5-EV03)",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/unitarias.test.js tests/api.test.js tests/estudiantes.test.js tests/programas.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
