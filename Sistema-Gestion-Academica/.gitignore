@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Frontend compilado (se genera con npm run build)
+frontend/dist/
+
+# Base de datos local: no se sube al repositorio
+backend/data/
+
+# Variables de entorno con claves
+.env
+
+# Archivos del sistema operativo y del editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

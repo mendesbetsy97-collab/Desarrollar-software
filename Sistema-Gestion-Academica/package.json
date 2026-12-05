@@ -1,0 +1,22 @@
+{
+  "name": "sistema-gestion-academica",
+  "version": "3.0.0",
+  "description": "Sistema de Gestión Académica: backend Express (rutas, controladores, middlewares) y frontend React",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w frontend",
+    "start": "npm start -w backend",
+    "test": "npm test -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
